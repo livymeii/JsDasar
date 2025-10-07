@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      function luasSegitiga(alas, tinggi) {
+        return 0.5 * alas * tinggi;
+      }
+      function kelilingLingkaran(r) {
+        return 2 * (22 / 7) * r;
+      }
+      function bilanganPrima(a) {
+        for (let i = 2; i < a; i++) {
+          if (a % i === 0) {
+            return false;
+          }
+        }
+        return true;
+      }
+
+      let pilihan;
+
+      do {
+        pilihan = prompt("1. luas segitiga 2. keliling lingkaran 3. bilangan prima 4. exit masukkan pilihan ");
+
+        if (pilihan == "4") {
+          break;
+        }
+        if (pilihan == "1") {
+          let alas = Number(prompt("masukkan alas"));
+          let tinggi = Number(prompt("masukkan tinggi"));
+          hasil = luasSegitiga(alas, tinggi);
+          console.log("hasilnya = " + hasil);
+        }
+        if (pilihan == "2") {
+          let r = Number(prompt("masukkan jari-jari"));
+          hasil = kelilingLingkaran(r);
+          console.log("hasilnya = " + hasil);
+        }
+        if (pilihan == "3") {
+          let a = Number(prompt("masukkan angka"));
+          hasil = bilanganPrima(a);
+          if (hasil) {
+            console.log("bilangan prima");
+          } else {
+            console.log("bukan bilangan prima");
+          }
+        }
+      } while (pilihan != "4");
+    </script>
+  </body>
+</html>

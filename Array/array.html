@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // let buah = []; //kurung siku sering di gunakan 
+        // let nilai = new Array(); //indentik dengan objek
+
+        //fifo (first in first out) dan lifo (last in first out) mempengaruhi beberapa method ini:
+        // push();//menambah array di akhir array
+        // pop();//menghapus data terakhir
+        // unshift();//menambah data di awal array
+        // shift();//menghapus data pertama
+
+        // let buah = ["apel", "jeruk", "mangga"];
+
+        // alert(buah[0]);//apel
+        // alert(buah[1]);//jeruk
+        // alert(buah[2]);//mangga
+
+        //array mendukung untuk menyimpan data dngan berbagai jenis tipe data
+
+        // let arr = ['apel', {nama:'sopi'}, true, function(){alert('hai');}];
+
+        // alert(arr[1].nama);
+        // alert[3]();
+
+        //array method - menambah dan menghapus data
+
+        // let hewan = ["kucing", "anjing"];
+        // hewan.push("kelinci");
+        // hewan.pop();
+        // hewan.unshift("burung");
+        // hewan.shift();
+        // alert(hewan);
+
+        //menggabungkan & memotong arrya
+        // let a = [1, 2, 3];
+        // let b = [4, 5];
+        // let gabung = a.concat(b);
+        // console.info(gabung);
+
+        // let buah2 = ["apel", "mangga", "jeruk", "pisang"];
+        // let potong = buah2.slice(1,3);
+        // console.info(potong);
+
+        //pencarian dan pengurutan
+    //    let angka = [10, 5, 20, 1];
+    //    console.info(angka.indexOf(20));
+    //    console.info(angka.includes(15));
+    //    angka.sort();
+    //    angka.reverse();
+
+        //cara menampilkan data pada array
+        // let siswa = ["andi", "budi", "citra"];
+        // for (let i = 0; i < siswa.length; i++){
+        //     console.info(siswa[i]);
+        // }
+        
+        // console.info("Daftar Siswa");
+        // siswa.forEach(function(nama, index){
+        //     console.info( (index+1 )+"." +nama);
+        // });
+
+
+    // tugas
+    // function Ratarata(data_nilai) {
+    //     let total = 0;
+    //     for (let i = 0; i < data_nilai.length; i++) {
+    //         total += data_nilai[i];
+    //     }
+    //     return total / data_nilai.length;
+    // }
+    // let n = Number(prompt("Banyaknya data:"));
+    // let data_nilai = [];
+    // for (let i = 1; i <= n; i++) {
+    //     let nilai = Number(prompt("Masukkan nilai ke-" + i + ":"));
+    //     data_nilai.push(nilai);
+    // }
+    // let hasil = Ratarata(data_nilai);
+    // console.info("Nilai rata-ratanya adalah = " + hasil);
+
+//     function rataRata(data_nilai){
+//     let total = 0;
+//     for(let i = 0; i < data_nilai.length; i++) total += data_nilai[i];
+//     return total / data_nilai.length;
+// }
+
+// function urutkan(data_nilai, arah="naik"){
+//     let hasil = data_nilai.slice();
+//     if(arah === "naik") hasil.sort((a,b)=>a-b);
+//     else if(arah === "turun") hasil.sort((a,b)=>b-a);
+//     else console.warn("Arah tidak valid, default naik");
+//     return hasil;
+// }
+
+// function nilaiTerbesar(data_nilai){
+//     let max = data_nilai[0];
+//     for(let i = 1; i < data_nilai.length; i++){
+//         if(data_nilai[i] > max) max = data_nilai[i];
+//     }
+//     return max;
+// }
+
+// function fibonacci(n){
+//     let fib = [];
+//     if(n >= 1) fib.push(0);
+//     if(n >= 2) fib.push(1);
+//     for(let i = 2; i < n; i++){
+//         fib.push(fib[i-1]+fib[i-2]);
+//     }
+//     return fib;
+// }
+
+// let pilihan;
+// do {
+//      pilihan = prompt("1 = hitung rata-rata, 2 = mengurutkan angka, 3 = mencari angka terbesar, 4 = fibonaci, 5 = exit. masukkan pilihan");
+
+//     if(pilihan == "1"){
+//         let n = Number(prompt("Banyak data:"));
+//         let data = [];
+//         for(let i=1;i<=n;i++) data.push(Number(prompt("Masukkan nilai ke-"+i)));
+//         let hasil = rataRata(data);
+//         console.log("Rata-rata = " + hasil);
+//     }
+//     if(pilihan == "2"){
+//         let n = Number(prompt("Banyak data:"));
+//         let data = [];
+//         for(let i=1;i<=n;i++) data.push(Number(prompt("Masukkan nilai ke-"+i)));
+//         let arah = prompt("Urutkan 'naik' atau 'turun'?");
+//         let hasil = urutkan(data, arah);
+//         console.log("Hasil urut: " + hasil);
+//     }
+//     if(pilihan == "3"){
+//         let n = Number(prompt("Banyak data:"));
+//         let data = [];
+//         for(let i=1;i<=n;i++) data.push(Number(prompt("Masukkan nilai ke-"+i)));
+//         let hasil = nilaiTerbesar(data);
+//         console.log("Nilai terbesar = " + hasil);
+//     }
+//     if(pilihan == "4"){
+//         let n = Number(prompt("Jumlah elemen Fibonacci:"));
+//         let hasil = fibonacci(n);
+//         console.log("Deret Fibonacci = " + hasil);
+//     }
+
+// } while(pilihan != "5");
+    
+    </script>
+</body>
+</html>

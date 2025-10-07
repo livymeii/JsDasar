@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+     let pilihan;
+
+      do{
+            pilihan = prompt("1 = penjumlahan, 2 = pengurangan, 3 = perkalian, 4 = pembagian, 5 = exit. masukkan pilihan");
+        if(pilihan == "1"){
+            let a = Number(prompt("masukkan angka pertama :"));
+            let b = Number(prompt("masukkan angka kedua :"));
+            let hasil = a + b;
+
+            console.log("hasilnya = " + hasil);
+        } else if (pilihan == "2") {
+            let a = Number(prompt("masukkan angka pertama:"));
+            let b = Number(prompt("masukkan angka kedua:"));
+            let hasil = a - b;
+            console.log("hasilnya = " + hasil);
+        }else if (pilihan == "3"){
+            let a = Number(prompt("masukkan angka pertama:"));
+            let b = Number(prompt("masukkan angka kedua:"));
+            let hasil = a * b;
+            console.log ("hasilnya = " + hasil);
+        }else if (pilihan == "4"){
+          let a = Number(prompt("masukkan angka pertama:"));
+          let b = Number(prompt("masukkan angka kedua:"));
+          let hasil = a / b;
+          console.log ("hasilnya = " + hasil);
+        }
+      } while (pilihan != "5");
+     
+    </script>
+</body>
+</html>
